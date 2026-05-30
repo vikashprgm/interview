@@ -1,10 +1,10 @@
-import { createFileRoute, useLoaderData } from '@tanstack/react-router'
+import { createFileRoute } from '@tanstack/react-router'
 export const Route = createFileRoute('/')({
     loader : ()=> getquiz(),
     component: Home 
   })
 
-import { getquiz, type question } from '#/utils/quiz'
+import { getquiz, type question } from '@/utils/quiz'
 import { QuizCard } from '#/components/QuizCard'
 
 function Home() {

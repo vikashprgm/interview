@@ -24,6 +24,11 @@ type answerprop = {
     opt : string,
     ques : question
 }
+
+export function getquiz() : question[] {
+    return data
+}
+
 export function answerCheck ( prop : answerprop ) {
     const id:string  = prop.ques.id
     const chosen:string = prop.opt
